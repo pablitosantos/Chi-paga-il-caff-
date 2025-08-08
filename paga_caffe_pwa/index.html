@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.json">
+  <title>€hi paga il caffè?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      background: #f8f8f8;
+    }
+    h1 { color: #b5651d; }
+    .interval { font-size: 1.2em; margin: 10px 0; }
+    input[type=number] {
+      font-size: 2em;
+      padding: 5px;
+      width: 150px;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+    .message { font-weight: bold; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>€hi paga il caffè?</h1>
+  <div>
+    <label>Numero di cifre: </label>
+    <select id="digits">
+      <option value="1">1 cifra</option>
+      <option value="2">2 cifre</option>
+      <option value="3">3 cifre</option>
+      <option value="4">4 cifre</option>
+      <option value="5">5 cifre</option>
+    </select>
+    <button onclick="startGame()">Avvia</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <div class="interval" id="max">Limite massimo: </div>
+    <input type="number" id="guess" placeholder="Numero..." />
+    <div class="interval" id="min">Limite minimo: </div>
+    <button onclick="makeGuess()">Invia</button>
+    <div class="message" id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
